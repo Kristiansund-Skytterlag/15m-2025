@@ -1,0 +1,20 @@
+{
+"Events":[
+{
+"name":"15m",
+"data":{"Mesterskap Rekrutt":"Mesterskap Rekrutt","Mesterskap Eldre rekrutt":"Mesterskap Eldre rekrutt","Mesterskap Junior":"Mesterskap Junior","Mesterskap Eldre Junior":"Mesterskap Eldre Junior","Mesterskap V65":"Mesterskap V65","Mesterskap V75":"Mesterskap V75","Mesterskap Klasse 1":"Mesterskap Klasse 1","Mesterskap Klasse 2":"Mesterskap Klasse 2","Mesterskap Klasse EJ/3-5":"Mesterskap Klasse EJ/3-5","Mesterskap V55":"Mesterskap V55","Mesterskap Kikkert":"Mesterskap Kikkert","Mesterskap Åpen klasse":"Mesterskap Åpen klasse","25 Skudd-NU":"25 Skudd-NU","15 Skudd-R":"15 Skudd-R","15 Skudd-ER":"15 Skudd-ER","15 Skudd-J":"15 Skudd-J","15 Skudd-EJ":"15 Skudd-EJ","15 Skudd-SK1":"15 Skudd-SK1","15 Skudd-SK2":"15 Skudd-SK2","15 Skudd-V65":"15 Skudd-V65","15 Skudd-V75":"15 Skudd-V75","15 Skudd-1":"15 Skudd-1","15 Skudd-2":"15 Skudd-2","15 Skudd-3":"15 Skudd-3","15 Skudd-4":"15 Skudd-4","15 Skudd-5":"15 Skudd-5","15 Skudd-V55":"15 Skudd-V55","15 Skudd-KIK":"15 Skudd-KIK","15 Skudd-Å":"15 Skudd-Å","10 Skudd-R":"10 Skudd-R","10 Skudd-ER":"10 Skudd-ER","10 Skudd-J":"10 Skudd-J","10 Skudd-EJ":"10 Skudd-EJ","10 Skudd-SK1":"10 Skudd-SK1","10 Skudd-SK2":"10 Skudd-SK2","10 Skudd-V65":"10 Skudd-V65","10 Skudd-V75":"10 Skudd-V75","10 Skudd-1":"10 Skudd-1","10 Skudd-2":"10 Skudd-2","10 Skudd-3":"10 Skudd-3","10 Skudd-4":"10 Skudd-4","10 Skudd-5":"10 Skudd-5","10 Skudd-V55":"10 Skudd-V55","10 Skudd-KIK":"10 Skudd-KIK","10 Skudd-Å":"10 Skudd-Å","25 Skudd-R":"25 Skudd-R","25 Skudd-ER":"25 Skudd-ER","25 Skudd-J":"25 Skudd-J","25 Skudd-EJ":"25 Skudd-EJ","25 Skudd-SK1":"25 Skudd-SK1","25 Skudd-SK2":"25 Skudd-SK2","25 Skudd-V65":"25 Skudd-V65","25 Skudd-V75":"25 Skudd-V75","25 Skudd-1":"25 Skudd-1","25 Skudd-2":"25 Skudd-2","25 Skudd-3":"25 Skudd-3","25 Skudd-4":"25 Skudd-4","25 Skudd-5":"25 Skudd-5","25 Skudd-V55":"25 Skudd-V55","25 Skudd-KIK":"25 Skudd-KIK","25 Skudd-Å":"25 Skudd-Å"}
+}
+],
+
+"Relays":[
+{
+"name":"15m",
+"day":"Fredag 14/11",
+"data":{"1(17:00)":"1-Relay-1.json","2(17:45)":"1-Relay-2.json","3(18:30)":"1-Relay-3.json","4(19:15)":"1-Relay-4.json","5(20:00)":"1-Relay-5.json","6(20:45)":"1-Relay-6.json"}
+,
+"day":"Lørdag 15/11",
+"data":{"7(10:00)":"1-Relay-7.json","8(10:45)":"1-Relay-8.json","9(11:30)":"1-Relay-9.json","10(12:15)":"1-Relay-10.json","11(13:00)":"1-Relay-11.json","12(13:45)":"1-Relay-12.json","13(14:30)":"1-Relay-13.json","14(15:15)":"1-Relay-14.json","15(16:00)":"1-Relay-15.json","16(16:45)":"1-Relay-16.json","17(17:30)":"1-Relay-17.json","18(18:15)":"1-Relay-18.json"}
+
+}
+]
+}
